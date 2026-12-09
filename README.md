@@ -2,7 +2,7 @@
 
 Kurs-Check für analytische Arbeit, als [Skill für Claude Code](https://code.claude.com/docs/en/skills).
 
-Bei Sessions, in denen man zum Teil über mehrere Tage arbeitet und vielleicht irgendwann den Faden verliert, weiß man manchmal einfach gar nicht mehr, worum es im Kern eigentlich ging. Oder wie man zum letzten Ergebnis gelangt ist. Mit diesem Skill bekommt man einfach nochmal eine Übersicht, mit der man checken kann, ob man hier noch on track ist oder was eigentlich überhaupt das Thema war.
+Bei Sessions, die sich über mehrere Tage ziehen, kann man irgendwann den Faden verlieren. Dann weiß man manchmal nicht mehr, worum es im Kern ging oder wie man zum letzten Ergebnis gekommen ist. Mit `/wtf` bekommt man eine Übersicht, die zeigt, was die ursprüngliche Aufgabe war und ob die Arbeit noch auf Kurs ist.
 
 ## Wofür
 
