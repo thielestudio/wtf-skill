@@ -2,7 +2,7 @@
 
 Kurs-Check für analytische Arbeit, als [Skill für Claude Code](https://code.claude.com/docs/en/skills).
 
-`/wtf` hält eine laufende Analyse an, holt die Aufgabe im Originalwortlaut zurück und misst alles Bisherige daran. Das Ergebnis steht in einfacher Sprache da, sodass es auch jemand versteht, der nicht dabei war.
+Bei Sessions, in denen man zum Teil über mehrere Tage arbeitet und vielleicht irgendwann den Faden verliert, weiß man manchmal einfach gar nicht mehr, worum es im Kern eigentlich ging. Oder wie man zum letzten Ergebnis gelangt ist. Mit diesem Skill bekommt man einfach nochmal eine Übersicht, mit der man checken kann, ob man hier noch on track ist oder was eigentlich überhaupt das Thema war.
 
 ## Wofür
 
